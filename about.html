@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про нас — Гончар Косів</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">☕🏺</span>
+                <span class="logo-text">Гончар</span>
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" class="active" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню та Послуги</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 data-i18n="about_page_title">Про майстерню «Гончар»</h1>
+                <p data-i18n="about_page_subtitle">Поєднання гуцульських традицій та кавової культури в Косові</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="grid-2col">
+                    <div class="about-text-content">
+                        <p data-i18n="about_p1">«Гончар» — це затишна авторська майстерня кераміки та кави в самому серці Косова, заснована відомою гончарною родиною Чорних. Тут автентичні традиції гуцульського ремесла гармонійно поєднуються із сучасною кавовою культурою, створюючи унікальну атмосферу тепла й творчості. Відвідувачі мають можливість не лише посмакувати ароматною кавою, а й пити її з унікальних чашок, виготовлених безпосередньо на місці майстрами.</p>
+                        <p data-i18n="about_p2">Окрім затишної кав'ярні, простір функціонує як повноцінна керамічна майстерня, де кожен охочий може зануритися в процес створення глиняного посуду. За попереднім записом тут проводяться індивідуальні та групові майстер-класи з гончарства, на яких можна спробувати свої сили за гончарним кругом під керівництвом досвідчених професіоналів.</p>
+                        <p data-i18n="about_p3">Заклад є справжньою окрасою краю, що приваблює як мешканців міста, так і туристів, які прагнуть доторкнутися до багатого культурного надбання Карпат. Поєднання запашних напоїв, творчого натхнення та справжнього народного ремесла робить візит до «Гончаря» незабутнім досвідом для кожного гостя.</p>
+                    </div>
+                    <div class="about-images">
+                        <div class="img-container mb-4">
+                            <img src="images/photo-04.jpg" alt="Літня тераса кав'ярні Гончар" loading="lazy">
+                        </div>
+                        <div class="img-container">
+                            <img src="images/photo-08.jpg" alt="Барна стійка кав'ярні Гончар" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3>«Гончар»</h3>
+                <p data-i18n="footer_desc">Майстерня кераміки та кави в Косові</p>
+            </div>
+            <div class="footer-contacts">
+                <p><strong>Адреса:</strong> вул. Небесної Сотні, 4, Косів</p>
+                <p><strong>Телефон:</strong> <a href="tel:+380686205997">+380 68 620 5997</a></p>
+                <p><strong>Години:</strong> Пн-Нд: 09:00 - 19:00</p>
+            </div>
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/gonchar.coffee/" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://maps.google.com/?q=вул.+Небесної+Сотні,+4,+Косів,+Івано-Франківська+область" target="_blank" rel="noopener" data-i18n="map_link">Google Maps</a>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 «Гончар». <span data-i18n="rights">Усі права захищені.</span></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
